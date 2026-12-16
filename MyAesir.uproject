@@ -27,5 +27,9 @@
 			"Name": "WaterAdvanced",
 			"Enabled": true
 		}
+	],
+	"TargetPlatforms": [
+		"Linux",
+		"Windows"
 	]
 }
